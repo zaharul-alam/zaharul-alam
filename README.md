@@ -2,7 +2,7 @@
 
 ## Data Analyst | ETL Developer | BI Dashboard Specialist
 
-🔭 Currently working as **Senior Analyst at eWards**  
+🔭 Currently working as **Data Analyst at eWards**  
 🌱 Building data pipelines, automating ETL processes, and creating BI solutions on AWS  
 💡 Passionate about turning raw data into actionable business insights  
 
