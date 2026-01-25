@@ -28,7 +28,7 @@
 
 | Project | Description | Tech |
 |---------|-------------|------|
-| [Ginesys Bill Sync Automation](https://github.com/zaharul-alam/ginesys-bill-sync-automation) | Automated ETL pipeline with cron scheduling on AWS EC2 | Python, AWS, Cron |
+| [Ginesys Bill Sync Automation](https://github.com/zaharul-alam/-ginesys-bill-sync-automation) | Automated ETL pipeline with cron scheduling on AWS EC2 | Python, AWS, Cron |
 | [Logic Upload Platform](https://github.com/zaharul-alam/logic-upload-automation) | Full-stack data upload application with REST APIs | Python, Flask, HTML/JS |
 
 ---
